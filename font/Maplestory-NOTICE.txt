@@ -1,0 +1,6 @@
+메이플스토리 서체 (Maplestory OTF Bold)
+Copyright (c) 2017 NEXON-Maplestory. All rights reserved. Font designed by FONTRIX Inc.
+출처: 넥슨 메이플스토리 서체, https://noonnu.cc/font_page/427
+
+넥슨이 무료로 배포하는 서체입니다. 배포된 파일을 고치지 않고 그대로 담았습니다(파일 이름의 빈칸만 _로 바꿈).
+서체를 고치거나 팔 수 없습니다.
