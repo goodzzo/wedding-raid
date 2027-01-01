@@ -1,2 +1,4 @@
+let 못받음=false;addEventListener('error',e=>{const n=e.target;if(n===window||!/^(SCRIPT|LINK)$/.test(n?.tagName||'')||/(textures|sounds)(-m)?\.js/.test(n.src||''))return;if(못받음)return;못받음=true;try{const c=+sessionStorage.getItem('모코코다시')||0;if(c>3)return;sessionStorage.setItem('모코코다시',c+1);setTimeout(()=>location.reload(),500+c*900)}catch{}},true);
+addEventListener('load',()=>{try{if(!못받음)sessionStorage.removeItem('모코코다시')}catch{}});      // 통신이 나빠 파일 하나라도 못 받으면 첫 화면에서 스스로 다시 받음(네 번까지)
 const 모코코가볍게=!matchMedia('(hover:hover) and (pointer:fine)').matches&&Math.min(screen.width,screen.height)<700;
 const [재질준비]=['textures','sounds'].map(f=>new Promise(r=>{const go=n=>{const s=document.createElement('script');s.src=f+(모코코가볍게?'-m':'')+'.js';s.onload=r;s.onerror=()=>{s.remove();n?setTimeout(go,800,n-1):r()};document.head.append(s)};go(2)}));
